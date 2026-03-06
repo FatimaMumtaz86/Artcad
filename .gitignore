@@ -1,7 +1,16 @@
-# Python
-venv/
-.venv/
+# Node/Next
+node_modules/
+.next/
+out/
+dist/
+*.log
 
-# Node.js
-frontend/node_modules/
-frontend/.next/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local logs
+dev-stdout.log
+dev-stderr.log
