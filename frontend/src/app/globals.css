@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --teal: #2a9d8f;
+  --teal-dark: #1e7a6e;
+  --teal-light: #4ec5b5;
+  --ink: #0d1117;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  * { box-sizing: border-box; }
+}
+
+@layer utilities {
+  .font-display  { font-family: var(--font-bebas), sans-serif; }
+  .font-serif    { font-family: var(--font-cormorant), serif; }
+
+  .text-shadow-lg {
+    text-shadow: 0 2px 40px rgba(0,0,0,0.5);
+  }
+
+  /* Gradient overlays */
+  .hero-overlay {
+    background: linear-gradient(135deg,
+      rgba(13,17,23,0.88) 0%,
+      rgba(13,17,23,0.65) 55%,
+      rgba(13,17,23,0.80) 100%);
+  }
+
+  /* Animated grid */
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(42,157,143,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(42,157,143,0.07) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  /* Reveal animation */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0d1117; }
+::-webkit-scrollbar-thumb { background: #2a9d8f; border-radius: 3px; }
