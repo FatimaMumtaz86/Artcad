@@ -1,5 +1,7 @@
-# Ignore Python virtual environment
+# Python
+venv/
 .venv/
 
-# Ignore Node.js dependencies
+# Node.js
 frontend/node_modules/
+frontend/.next/
