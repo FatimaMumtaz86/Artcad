@@ -2,16 +2,32 @@
 
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
+import { getPortfolio } from '@/lib/api'
+
+const categories = ['exterior', 'interior', 'outdoor', 'Design & build'] as const
+type PortfolioCategory = (typeof categories)[number]
 
 type PortfolioItem = {
   src: string
   alt: string
   title: string
   tag: string
-  cat: 'exterior' | 'interior' | 'outdoor'
+  cat: PortfolioCategory
 }
 
-const items: PortfolioItem[] = [
+type ApiPortfolioItem = {
+  id: number
+  title: string
+  tag: string
+  category: string
+  image: string
+  description?: string | null
+}
+
+const isPortfolioCategory = (value: string): value is PortfolioCategory =>
+  categories.includes(value as PortfolioCategory)
+
+const fallbackItems: PortfolioItem[] = [
   {
     src: '/images/exterior-night.jpg',
     alt: 'Luxury villa night render',
@@ -75,15 +91,68 @@ const items: PortfolioItem[] = [
     tag: 'Interior Design - 3D Render',
     cat: 'interior',
   },
+  {
+    src: '/images/r4.jpg',
+    alt: 'Ground Plus 4 Commercial Building - Zamzama DHA render',
+    title: 'Ground Plus 4 Commercial Building - Zamzama DHA',
+    tag: 'Exterior Design - Construction - 3D Visualization',
+    cat: 'Design & build',
+  },
 ]
 
-const filters = ['all', 'exterior', 'interior', 'outdoor'] as const
+const filters = ['all', ...categories] as const
 
 export default function Portfolio() {
+  const [items, setItems] = useState<PortfolioItem[]>(fallbackItems)
   const [active, setActive] = useState<(typeof filters)[number]>('all')
   const [selected, setSelected] = useState<PortfolioItem | null>(null)
 
   const filtered = active === 'all' ? items : items.filter(item => item.cat === active)
+
+  useEffect(() => {
+    let isMounted = true
+
+    const loadPortfolio = async () => {
+      try {
+        const data = (await getPortfolio()) as ApiPortfolioItem[]
+        if (!Array.isArray(data)) return
+
+        const mappedItems = data
+          .filter(
+            (item): item is ApiPortfolioItem =>
+              !!item &&
+              typeof item.title === 'string' &&
+              typeof item.tag === 'string' &&
+              typeof item.category === 'string' &&
+              typeof item.image === 'string',
+          )
+          .map(item => {
+            if (!isPortfolioCategory(item.category)) return null
+
+            return {
+              src: item.image,
+              alt: item.title,
+              title: item.title,
+              tag: item.tag,
+              cat: item.category,
+            } as PortfolioItem
+          })
+          .filter((item): item is PortfolioItem => item !== null)
+
+        if (isMounted && mappedItems.length > 0) {
+          setItems(mappedItems)
+        }
+      } catch (error) {
+        console.error('Failed to load portfolio API data, using fallback items.', error)
+      }
+    }
+
+    loadPortfolio()
+
+    return () => {
+      isMounted = false
+    }
+  }, [])
 
   useEffect(() => {
     if (!selected) return

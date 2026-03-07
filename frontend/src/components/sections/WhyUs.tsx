@@ -39,7 +39,7 @@ export function WhyUs() {
   }, [])
 
   return (
-    <section id="whyus" className="py-28 bg-white">
+    <section id="why-us" className="py-28 bg-white">
       <div className="max-w-[1200px] mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
           <div>

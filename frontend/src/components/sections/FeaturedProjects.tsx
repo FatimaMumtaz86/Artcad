@@ -1,11 +1,11 @@
 // ── FeaturedProjects ──
 const projects = [
-  { num:'01', title:'Tribeca Office Interior Design', desc:'Full 3D rendered animation walkthrough for a corporate office — showcasing Artcad\'s visualization at its highest level.', tag:'Interior Design · 3D Animation' },
-  { num:'02', title:'Zamzama Mall Renovation', desc:'Complete exterior redesign concept for a key Karachi commercial landmark — elevation and facade planning.', tag:'Exterior Design · Commercial' },
-  { num:'03', title:'120-Yard Residential Elevation', desc:'Client-based residential exterior design with modern facade treatment, premium materials, and architectural lighting.', tag:'Exterior Design · Residential' },
-  { num:'04', title:'KHI Port Trust Conference Room', desc:'Interior design and space planning for a professional conference room — combining functionality with refined aesthetics.', tag:'Interior Design · Commercial' },
-]
-
+  { num:'01', title:'Ground Plus 4 Commercial Building', desc:'Complete design‑and‑build delivery of a modern commercial building — from architectural concept and interior/exterior design to full construction execution. The project combines contemporary aesthetics with robust engineering, ensuring functional layouts and a premium presence in one of Karachi’s most vibrant business districts.', tag:'Exterior Design · Interior Design · Construction · Commercial ' },
+  { num:'02', title:'Zamzama Mall Renovation', desc:'Complete exterior and interior redesign concept for a key Karachi commercial landmark — elevation and facade planning.', tag:'Exterior Design · Interior Design · Commercial' },
+  { num:'03', title:'Residential Elevation', desc:'Client-based residential exterior design with modern facade treatment, premium materials, and architectural lighting.', tag:'Exterior Design · Residential' },
+  { num:'04', title:'Karachi Port Trust Conference Room', desc:'Interior design and space planning for a professional conference room — combining functionality with refined aesthetics.', tag:'Interior Design · Commercial' },
+  { num:'05', title:'Tribeca Office Interior Design', desc:'Full 3D rendered animation walkthrough for a corporate office — showcasing Artcad\'s visualization at its highest level.', tag:'Interior Design · 3D Animation' },
+  ]
 export default function FeaturedProjects() {
   return (
     <section id="projects" className="py-28 bg-ink">

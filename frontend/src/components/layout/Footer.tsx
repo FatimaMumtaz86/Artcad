@@ -74,10 +74,10 @@ export default function Footer() {
             <h5 className="text-[11px] font-semibold tracking-[2px] uppercase text-white mb-5">Connect</h5>
             <div className="flex flex-col gap-2.5">
               <a href="https://www.instagram.com/artcad14/" target="_blank" rel="noopener" className="text-sm text-gray-500 hover:text-teal-light transition-colors">Instagram @artcad14</a>
-              <a href="https://www.linkedin.com/in/ARamnamumtaz289/" target="_blank" rel="noopener" className="text-sm text-gray-500 hover:text-teal-light transition-colors">LinkedIn â€” Amna</a>
-              <a href="https://www.linkedin.com/in/artcad91/" target="_blank" rel="noopener" className="text-sm text-gray-500 hover:text-teal-light transition-colors">LinkedIn â€” Artcad</a>
+              <a href="https://www.linkedin.com/in/ARamnamumtaz289/" target="_blank" rel="noopener" className="text-sm text-gray-500 hover:text-teal-light transition-colors">LinkedIn  Amna</a>
+              <a href="https://www.linkedin.com/in/artcad91/" target="_blank" rel="noopener" className="text-sm text-gray-500 hover:text-teal-light transition-colors">LinkedIn  Artcad</a>
               <a href="https://www.behance.net/gallery/208208761/GRAPHIC-DESIGNING-PORTFOLIO" target="_blank" rel="noopener" className="text-sm text-gray-500 hover:text-teal-light transition-colors">Behance Portfolio</a>
-              <a href="#contact" className="text-sm text-teal hover:text-teal-light transition-colors font-medium">Get a Quote â†’</a>
+              <a href="#contact" className="text-sm text-teal hover:text-teal-light transition-colors font-medium">Get a Quote </a>
             </div>
           </div>
         </div>
