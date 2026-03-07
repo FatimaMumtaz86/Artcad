@@ -51,7 +51,7 @@ export default function About() {
               Artcad is where creative vision meets structural precision - a multidisciplinary design and build company offering end-to-end solutions from concept to completion.
             </p>
             <p className="text-[15px] text-gray-500 leading-relaxed mb-4">
-              Founded by <strong className="text-ink">Engineer Mumtaz Ahmed</strong> and <strong className="text-ink">Amna Mumtaz</strong>, we unite architecture, digital design, and construction contracting. Notable projects include the <em>Tribeca Office 3D Animation</em>, <em>Zamzama Mall Renovation</em>, <em>KHI Port Trust Conference Room</em>, and residential elevations across Karachi.
+              Founded by <strong className="text-ink">Engineer Mumtaz Ahmed</strong> and <strong className="text-ink">Amna Mumtaz</strong>, we unite architecture, digital design, and construction contracting. Notable projects include the <em>Tribeca Office 3D Animation</em>, <em>Zamzama Mall Renovation</em>, <em>Karachi Port Trust Conference Room</em>, and residential elevations across Karachi.
             </p>
             <div className="flex gap-6 flex-wrap my-6">
               {['Design Excellence', 'Technical Precision', 'End-to-End Delivery'].map(p => (

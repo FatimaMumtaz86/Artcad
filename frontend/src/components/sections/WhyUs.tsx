@@ -5,7 +5,7 @@ import { useEffect, useRef } from 'react'
 const whyPoints = [
   { title:'Integrated Process', desc:'Design and construction teams collaborate from Day 1, eliminating costly miscommunications.' },
   { title:'Cutting-Edge Software Stack', desc:'SketchUp, AutoCAD, Rhino, Revit, Lumion, Enscape, D5, V-Ray, Illustrator & Photoshop.' },
-  { title:'Proven Track Record', desc:'Tribeca Office Animation, Zamzama Mall, KHI Port Trust — our portfolio speaks for itself.' },
+  { title:'Proven Track Record', desc:'Tribeca Office Animation, Zamzama Mall, Karachi Port Trust — our portfolio speaks for itself.' },
   { title:'Client-First Approach', desc:'Your vision drives every decision. We listen before we design, and communicate throughout.' },
 ]
 const stats = [
